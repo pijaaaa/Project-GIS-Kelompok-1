@@ -1,0 +1,1452 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+{
+    "type": "Feature",
+    "id": 1,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.408298, 0.530820]
+    },
+    "properties": {
+      "No_": 1,
+      "Latitude_DD": 0.530820,
+      "Longitude_DD": 101.408298,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 2,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.406109, 0.531649]
+    },
+    "properties": {
+      "No_": 2,
+      "Latitude_DD": 0.531649,
+      "Longitude_DD": 101.406109,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 3,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.405746, 0.529589]
+    },
+    "properties": {
+      "No_": 3,
+      "Latitude_DD": 0.529589,
+      "Longitude_DD": 101.405746,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 4,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.404687, 0.529347]
+    },
+    "properties": {
+      "No_": 4,
+      "Latitude_DD": 0.529347,
+      "Longitude_DD": 101.404687,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 5,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.401375, 0.532786]
+    },
+    "properties": {
+      "No_": 5,
+      "Latitude_DD": 0.532786,
+      "Longitude_DD": 101.401375,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 6,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.401658, 0.531050]
+    },
+    "properties": {
+      "No_": 6,
+      "Latitude_DD": 0.531050,
+      "Longitude_DD": 101.401658,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 7,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.399777, 0.530458]
+    },
+    "properties": {
+      "No_": 7,
+      "Latitude_DD": 0.530458,
+      "Longitude_DD": 101.399777,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 8,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.400998, 0.538295]
+    },
+    "properties": {
+      "No_": 8,
+      "Latitude_DD": 0.538295,
+      "Longitude_DD": 101.400998,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 9,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.404210, 0.541558]
+    },
+    "properties": {
+      "No_": 9,
+      "Latitude_DD": 0.541558,
+      "Longitude_DD": 101.404210,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 10,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.405031, 0.541477]
+    },
+    "properties": {
+      "No_": 10,
+      "Latitude_DD": 0.541477,
+      "Longitude_DD": 101.405031,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 11,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.404736, 0.541204]
+    },
+    "properties": {
+      "No_": 11,
+      "Latitude_DD": 0.541204,
+      "Longitude_DD": 101.404736,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 12,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.405565, 0.543149]
+    },
+    "properties": {
+      "No_": 12,
+      "Latitude_DD": 0.543149,
+      "Longitude_DD": 101.405565,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 13,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.407092, 0.542869]
+    },
+    "properties": {
+      "No_": 13,
+      "Latitude_DD": 0.542869,
+      "Longitude_DD": 101.407092,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 14,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.407567, 0.542404]
+    },
+    "properties": {
+      "No_": 14,
+      "Latitude_DD": 0.542404,
+      "Longitude_DD": 101.407567,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 15,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.407030, 0.541687]
+    },
+    "properties": {
+      "No_": 15,
+      "Latitude_DD": 0.541687,
+      "Longitude_DD": 101.407030,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 16,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.404843, 0.507465]
+    },
+    "properties": {
+      "No_": 16,
+      "Latitude_DD": 0.507465,
+      "Longitude_DD": 101.404843,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 17,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.405723, 0.507465]
+    },
+    "properties": {
+      "No_": 17,
+      "Latitude_DD": 0.507465,
+      "Longitude_DD": 101.405723,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 18,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.406364, 0.507767]
+    },
+    "properties": {
+      "No_": 18,
+      "Latitude_DD": 0.507767,
+      "Longitude_DD": 101.406364,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 19,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.398498, 0.498239]
+    },
+    "properties": {
+      "No_": 19,
+      "Latitude_DD": 0.498239,
+      "Longitude_DD": 101.398498,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 20,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.401936, 0.498652]
+    },
+    "properties": {
+      "No_": 20,
+      "Latitude_DD": 0.498652,
+      "Longitude_DD": 101.401936,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 21,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.403556, 0.498852]
+    },
+    "properties": {
+      "No_": 21,
+      "Latitude_DD": 0.498852,
+      "Longitude_DD": 101.403556,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 22,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.409361, 0.499191]
+    },
+    "properties": {
+      "No_": 22,
+      "Latitude_DD": 0.499191,
+      "Longitude_DD": 101.409361,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 23,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.413754, 0.500147]
+    },
+    "properties": {
+      "No_": 23,
+      "Latitude_DD": 0.500147,
+      "Longitude_DD": 101.413754,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 24,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.415704, 0.534928]
+    },
+    "properties": {
+      "No_": 24,
+      "Latitude_DD": 0.534928,
+      "Longitude_DD": 101.415704,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 25,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.416026, 0.534059]
+    },
+    "properties": {
+      "No_": 25,
+      "Latitude_DD": 0.534059,
+      "Longitude_DD": 101.416026,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 26,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.414106, 0.531452]
+    },
+    "properties": {
+      "No_": 26,
+      "Latitude_DD": 0.531452,
+      "Longitude_DD": 101.414106,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 27,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.401752, 0.530509]
+    },
+    "properties": {
+      "No_": 27,
+      "Latitude_DD": 0.530509,
+      "Longitude_DD": 101.401752,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 28,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.401518, 0.529341]
+    },
+    "properties": {
+      "No_": 28,
+      "Latitude_DD": 0.529341,
+      "Longitude_DD": 101.401518,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 29,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.399112, 0.531882]
+    },
+    "properties": {
+      "No_": 29,
+      "Latitude_DD": 0.531882,
+      "Longitude_DD": 101.399112,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 30,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.396342, 0.534043]
+    },
+    "properties": {
+      "No_": 30,
+      "Latitude_DD": 0.534043,
+      "Longitude_DD": 101.396342,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 31,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.453539, 0.523299]
+    },
+    "properties": {
+      "No_": 31,
+      "Latitude_DD": 0.523299,
+      "Longitude_DD": 101.453539,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 32,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.455186, 0.524351]
+    },
+    "properties": {
+      "No_": 32,
+      "Latitude_DD": 0.524351,
+      "Longitude_DD": 101.455186,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 33,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.453476, 0.523266]
+    },
+    "properties": {
+      "No_": 33,
+      "Latitude_DD": 0.523266,
+      "Longitude_DD": 101.453476,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 34,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.455536, 0.518802]
+    },
+    "properties": {
+      "No_": 34,
+      "Latitude_DD": 0.518802,
+      "Longitude_DD": 101.455536,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 35,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.454050, 0.515495]
+    },
+    "properties": {
+      "No_": 35,
+      "Latitude_DD": 0.515495,
+      "Longitude_DD": 101.454050,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 36,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.454401, 0.514223]
+    },
+    "properties": {
+      "No_": 36,
+      "Latitude_DD": 0.514223,
+      "Longitude_DD": 101.454401,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 37,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.457285, 0.518528]
+    },
+    "properties": {
+      "No_": 37,
+      "Latitude_DD": 0.518528,
+      "Longitude_DD": 101.457285,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 38,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.456588, 0.518904]
+    },
+    "properties": {
+      "No_": 38,
+      "Latitude_DD": 0.518904,
+      "Longitude_DD": 101.456588,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 39,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.461813, 0.521317]
+    },
+    "properties": {
+      "No_": 39,
+      "Latitude_DD": 0.521317,
+      "Longitude_DD": 101.461813,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 40,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.462575, 0.520202]
+    },
+    "properties": {
+      "No_": 40,
+      "Latitude_DD": 0.520202,
+      "Longitude_DD": 101.462575,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 41,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.463068, 0.519730]
+    },
+    "properties": {
+      "No_": 41,
+      "Latitude_DD": 0.519730,
+      "Longitude_DD": 101.463068,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 42,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.461219, 0.519981]
+    },
+    "properties": {
+      "No_": 42,
+      "Latitude_DD": 0.519981,
+      "Longitude_DD": 101.461219,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 43,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.463104, 0.519530]
+    },
+    "properties": {
+      "No_": 43,
+      "Latitude_DD": 0.519530,
+      "Longitude_DD": 101.463104,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 44,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.464259, 0.519467]
+    },
+    "properties": {
+      "No_": 44,
+      "Latitude_DD": 0.519467,
+      "Longitude_DD": 101.464259,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 45,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.465862, 0.518185]
+    },
+    "properties": {
+      "No_": 45,
+      "Latitude_DD": 0.518185,
+      "Longitude_DD": 101.465862,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 46,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.464249, 0.514963]
+    },
+    "properties": {
+      "No_": 46,
+      "Latitude_DD": 0.514963,
+      "Longitude_DD": 101.464249,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 47,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.463132, 0.510370]
+    },
+    "properties": {
+      "No_": 47,
+      "Latitude_DD": 0.510370,
+      "Longitude_DD": 101.463132,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 48,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.462345, 0.509429]
+    },
+    "properties": {
+      "No_": 48,
+      "Latitude_DD": 0.509429,
+      "Longitude_DD": 101.462345,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 49,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.460399, 0.508638]
+    },
+    "properties": {
+      "No_": 49,
+      "Latitude_DD": 0.508638,
+      "Longitude_DD": 101.460399,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 50,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.459231, 0.508613]
+    },
+    "properties": {
+      "No_": 50,
+      "Latitude_DD": 0.508613,
+      "Longitude_DD": 101.459231,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 51,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.457928, 0.508105]
+    },
+    "properties": {
+      "No_": 51,
+      "Latitude_DD": 0.508105,
+      "Longitude_DD": 101.457928,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 52,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.457837, 0.508280]
+    },
+    "properties": {
+      "No_": 52,
+      "Latitude_DD": 0.508280,
+      "Longitude_DD": 101.457837,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 53,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.456297, 0.505647]
+    },
+    "properties": {
+      "No_": 53,
+      "Latitude_DD": 0.505647,
+      "Longitude_DD": 101.456297,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 54,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.455690, 0.506436]
+    },
+    "properties": {
+      "No_": 54,
+      "Latitude_DD": 0.506436,
+      "Longitude_DD": 101.455690,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 55,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.455288, 0.504593]
+    },
+    "properties": {
+      "No_": 55,
+      "Latitude_DD": 0.504593,
+      "Longitude_DD": 101.455288,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 56,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.454605, 0.505860]
+    },
+    "properties": {
+      "No_": 56,
+      "Latitude_DD": 0.505860,
+      "Longitude_DD": 101.454605,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 57,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.453536, 0.505829]
+    },
+    "properties": {
+      "No_": 57,
+      "Latitude_DD": 0.505829,
+      "Longitude_DD": 101.453536,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 58,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.455165, 0.507187]
+    },
+    "properties": {
+      "No_": 58,
+      "Latitude_DD": 0.507187,
+      "Longitude_DD": 101.455165,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 59,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.456728, 0.506256]
+    },
+    "properties": {
+      "No_": 59,
+      "Latitude_DD": 0.506256,
+      "Longitude_DD": 101.456728,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 60,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.456046, 0.508673]
+    },
+    "properties": {
+      "No_": 60,
+      "Latitude_DD": 0.508673,
+      "Longitude_DD": 101.456046,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+    {
+      "type": "Feature",
+      "id": 61,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.40438888888887,
+          0.5261666666666667
+        ]
+      },
+      "properties": {
+        "No_": 61,
+        "Titik_Koordinat_DMS": "0\u00c2\u00b031'34.2\"N 101\u00c2\u00b024'15.8\"E",
+        "Latitude_DD": 0.5261666666666667,
+        "Longitude_DD": 101.40438888888887,
+        "Jenis_Sampah": "campuran"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 62,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.4053611111111,
+          0.5278611111111111
+        ]
+      },
+      "properties": {
+        "No_": 62,
+        "Titik_Koordinat_DMS": "0\u00c2\u00b031'40.3\"N 101\u00c2\u00b024'19.3\"E",
+        "Latitude_DD": 0.5278611111111111,
+        "Longitude_DD": 101.4053611111111,
+        "Jenis_Sampah": "organik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 63,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.40469444444444,
+          0.5259722222222222
+        ]
+      },
+      "properties": {
+        "No_": 63,
+        "Titik_Koordinat_DMS": "0\u00c2\u00b031'33.5\"N 101\u00c2\u00b024'16.9\"E",
+        "Latitude_DD": 0.5259722222222222,
+        "Longitude_DD": 101.40469444444444,
+        "Jenis_Sampah": "plastik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 64,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.41911111111112,
+          0.5170000000000001
+        ]
+      },
+      "properties": {
+        "No_": 64,
+        "Titik_Koordinat_DMS": "0\u00c2\u00b031'01.2\"N 101\u00c2\u00b025'08.8\"E",
+        "Latitude_DD": 0.5170000000000001,
+        "Longitude_DD": 101.41911111111112,
+        "Jenis_Sampah": "campuran"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 65,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.4115,
+          0.5349722222222223
+        ]
+      },
+      "properties": {
+        "No_": 65,
+        "Titik_Koordinat_DMS": "0\u00c2\u00b032'05.9\"N 101\u00c2\u00b024'41.4\"E",
+        "Latitude_DD": 0.5349722222222223,
+        "Longitude_DD": 101.4115,
+        "Jenis_Sampah": "campuran"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 66,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.40875,
+          0.5345
+        ]
+      },
+      "properties": {
+        "No_": 66,
+        "Titik_Koordinat_DMS": "0\u00c2\u00b032'04.2\"N 101\u00c2\u00b024'31.5\"E",
+        "Latitude_DD": 0.5345,
+        "Longitude_DD": 101.40875,
+        "Jenis_Sampah": "plastik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 67,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.41216666666666,
+          0.5298888888888889
+        ]
+      },
+      "properties": {
+        "No_": 67,
+        "Titik_Koordinat_DMS": "0\u00c2\u00b031'47.6\"N 101\u00c2\u00b024'43.8\"E",
+        "Latitude_DD": 0.5298888888888889,
+        "Longitude_DD": 101.41216666666666,
+        "Jenis_Sampah": "organik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 68,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.41011111111112,
+          0.5303611111111111
+        ]
+      },
+      "properties": {
+        "No_": 68,
+        "Titik_Koordinat_DMS": "0\u00c2\u00b031'49.3\"N 101\u00c2\u00b024'36.4\"E",
+        "Latitude_DD": 0.5303611111111111,
+        "Longitude_DD": 101.41011111111112,
+        "Jenis_Sampah": "plastik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 69,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.40875,
+          0.5306666666666666
+        ]
+      },
+      "properties": {
+        "No_": 69,
+        "Titik_Koordinat_DMS": "0\u00c2\u00b031'50.4\"N 101\u00c2\u00b024'31.5\"E",
+        "Latitude_DD": 0.5306666666666666,
+        "Longitude_DD": 101.40875,
+        "Jenis_Sampah": "organik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 70,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.40830555555556,
+          0.5284444444444444
+        ]
+      },
+      "properties": {
+        "No_": 70,
+        "Titik_Koordinat_DMS": "0\u00c2\u00b031'42.4\"N 101\u00c2\u00b024'29.9\"E",
+        "Latitude_DD": 0.5284444444444444,
+        "Longitude_DD": 101.40830555555556,
+        "Jenis_Sampah": "campuran"
+      }
+    },
+  {
+    "type": "Feature",
+    "id": 71,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.470929, 0.510232]
+    },
+    "properties": {
+      "No_": 71,
+      "Latitude_DD": 0.510232,
+      "Longitude_DD": 101.470929,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 72,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.468131, 0.511279]
+    },
+    "properties": {
+      "No_": 72,
+      "Latitude_DD": 0.511279,
+      "Longitude_DD": 101.468131,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 73,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.468078, 0.511343]
+    },
+    "properties": {
+      "No_": 73,
+      "Latitude_DD": 0.511343,
+      "Longitude_DD": 101.468078,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 74,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.472261, 0.453040]
+    },
+    "properties": {
+      "No_": 74,
+      "Latitude_DD": 0.453040,
+      "Longitude_DD": 101.472261,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 75,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.473269, 0.456357]
+    },
+    "properties": {
+      "No_": 75,
+      "Latitude_DD": 0.456357,
+      "Longitude_DD": 101.473269,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 76,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.470818, 0.457635]
+    },
+    "properties": {
+      "No_": 76,
+      "Latitude_DD": 0.457635,
+      "Longitude_DD": 101.470818,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 77,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.464541, 0.457281]
+    },
+    "properties": {
+      "No_": 77,
+      "Latitude_DD": 0.457281,
+      "Longitude_DD": 101.464541,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 78,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.461057, 0.454301]
+    },
+    "properties": {
+      "No_": 78,
+      "Latitude_DD": 0.454301,
+      "Longitude_DD": 101.461057,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 79,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.460933, 0.450907]
+    },
+    "properties": {
+      "No_": 79,
+      "Latitude_DD": 0.450907,
+      "Longitude_DD": 101.460933,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 80,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.460996, 0.448927]
+    },
+    "properties": {
+      "No_": 80,
+      "Latitude_DD": 0.448927,
+      "Longitude_DD": 101.460996,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 81,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.457785, 0.446840]
+    },
+    "properties": {
+      "No_": 81,
+      "Latitude_DD": 0.446840,
+      "Longitude_DD": 101.457785,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 82,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.444524, 0.421157]
+    },
+    "properties": {
+      "No_": 82,
+      "Latitude_DD": 0.421157,
+      "Longitude_DD": 101.444524,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 83,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.444850, 0.422925]
+    },
+    "properties": {
+      "No_": 83,
+      "Latitude_DD": 0.422925,
+      "Longitude_DD": 101.444850,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 84,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.441658, 0.426125]
+    },
+    "properties": {
+      "No_": 84,
+      "Latitude_DD": 0.426125,
+      "Longitude_DD": 101.441658,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 85,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.447811, 0.428606]
+    },
+    "properties": {
+      "No_": 85,
+      "Latitude_DD": 0.428606,
+      "Longitude_DD": 101.447811,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 86,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.446271, 0.434098]
+    },
+    "properties": {
+      "No_": 86,
+      "Latitude_DD": 0.434098,
+      "Longitude_DD": 101.446271,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 87,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.448051, 0.436651]
+    },
+    "properties": {
+      "No_": 87,
+      "Latitude_DD": 0.436651,
+      "Longitude_DD": 101.448051,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 88,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.449713, 0.439262]
+    },
+    "properties": {
+      "No_": 88,
+      "Latitude_DD": 0.439262,
+      "Longitude_DD": 101.449713,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 89,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.454923, 0.446552]
+    },
+    "properties": {
+      "No_": 89,
+      "Latitude_DD": 0.446552,
+      "Longitude_DD": 101.454923,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 90,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.458390, 0.447331]
+    },
+    "properties": {
+      "No_": 90,
+      "Latitude_DD": 0.447331,
+      "Longitude_DD": 101.458390,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 91,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.460363, 0.448051]
+    },
+    "properties": {
+      "No_": 91,
+      "Latitude_DD": 0.448051,
+      "Longitude_DD": 101.460363,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 92,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.460118, 0.453365]
+    },
+    "properties": {
+      "No_": 92,
+      "Latitude_DD": 0.453365,
+      "Longitude_DD": 101.460118,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 93,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.459994, 0.456297]
+    },
+    "properties": {
+      "No_": 93,
+      "Latitude_DD": 0.456297,
+      "Longitude_DD": 101.459994,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 94,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.458249, 0.459024]
+    },
+    "properties": {
+      "No_": 94,
+      "Latitude_DD": 0.459024,
+      "Longitude_DD": 101.458249,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 95,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.460961, 0.464048]
+    },
+    "properties": {
+      "No_": 95,
+      "Latitude_DD": 0.464048,
+      "Longitude_DD": 101.460961,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 96,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.466585, 0.470534]
+    },
+    "properties": {
+      "No_": 96,
+      "Latitude_DD": 0.470534,
+      "Longitude_DD": 101.466585,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 97,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.469394, 0.475366]
+    },
+    "properties": {
+      "No_": 97,
+      "Latitude_DD": 0.475366,
+      "Longitude_DD": 101.469394,
+      "Jenis_Sampah": "plastik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 98,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.473123, 0.479819]
+    },
+    "properties": {
+      "No_": 98,
+      "Latitude_DD": 0.479819,
+      "Longitude_DD": 101.473123,
+      "Jenis_Sampah": "organik"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 99,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.478238, 0.484609]
+    },
+    "properties": {
+      "No_": 99,
+      "Latitude_DD": 0.484609,
+      "Longitude_DD": 101.478238,
+      "Jenis_Sampah": "campuran"
+    }
+  },
+  {
+    "type": "Feature",
+    "id": 100,
+    "geometry": {
+      "type": "Point",
+      "coordinates": [101.464232, 0.487805]
+    },
+    "properties": {
+      "No_": 100,
+      "Latitude_DD": 0.487805,
+      "Longitude_DD": 101.464232,
+      "Jenis_Sampah": "plastik"
+    }
+  }
+    
+  ]
+}
